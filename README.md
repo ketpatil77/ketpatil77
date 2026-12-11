@@ -47,6 +47,19 @@ I build and maintain AI, backend, and full-stack systems with an emphasis on rep
 | Platform & data | Cloudflare, AWS, Docker, PostgreSQL, MongoDB, Redis, Supabase |
 | Security & reliability | Network fundamentals, defensive analysis, authorization boundaries, operational verification |
 
+## Selected open-source contributions
+
+| Project | Contribution | Evidence |
+| --- | --- | --- |
+| [jsonrpclib-pelix](https://github.com/tcalmant/jsonrpclib) | Restored Python test helpers in source distributions and verified a wheel rebuilt from the source archive: 124 tests passed, 8 skipped | [Merged PR #82](https://github.com/tcalmant/jsonrpclib/pull/82) · [Released in 1.2.1](https://pypi.org/project/jsonrpclib-pelix/1.2.1/) |
+| [python-hdwallet](https://github.com/hdwallet-io/python-hdwallet) | Preserved build inputs and the `py.typed` marker; a maintainer independently verified the source-to-wheel rebuild and installed marker | [Merged PR #132](https://github.com/hdwallet-io/python-hdwallet/pull/132) |
+| [Ruflo](https://github.com/ruvnet/ruflo) | Repaired 25 broken user-guide links across architecture, tutorials, package references, and ADR navigation | [Merged PR #4223](https://github.com/ruvnet/ruflo/pull/4223) |
+| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Fixed locale loading for UTF-8 BOM files with regression coverage while preserving ordinary UTF-8 behavior | [Merged PR #1658](https://github.com/harry0703/MoneyPrinterTurbo/pull/1658) |
+
+[Read the contribution portfolio](CONTRIBUTIONS.md) for verified upstream case studies covering the problem, implementation, validation, maintainer feedback, and merge evidence.
+
+Current work includes active contributions to CrewAI, Omarchy, pytest, Ghidra, and other maintained projects. [View the active review queue](https://github.com/pulls?q=is%3Apr+author%3Aketpatil77+is%3Aopen).
+
 ## System topology
 
 <div align="center">
@@ -77,17 +90,6 @@ I build and maintain AI, backend, and full-stack systems with an emphasis on rep
 | [KETPORT](https://github.com/ketpatil77/KETPORT) | React and TypeScript portfolio system with component discipline, motion design, accessibility, and automated delivery |
 | [Chikitsamedha](https://github.com/ketpatil77/chikitsamedha) | Privacy-first medicine safety analysis with explainable interaction checks and profile-based risk scoring |
 | [Plant Disease Recognition](https://github.com/ketpatil77/Plant-Disease-Recognition-System) | PyTorch computer vision with bilingual workflows, report generation, environmental context, and offline-ready operation |
-
-## Selected open-source contributions
-
-| Project | Contribution | Evidence |
-| --- | --- | --- |
-| [Ruflo](https://github.com/ruvnet/ruflo) | Repaired 25 broken user-guide links across architecture, tutorials, package references, and ADR navigation | [Merged PR #4223](https://github.com/ruvnet/ruflo/pull/4223) |
-| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Fixed locale loading for UTF-8 BOM files with regression coverage while preserving ordinary UTF-8 behavior | [Merged PR #1658](https://github.com/harry0703/MoneyPrinterTurbo/pull/1658) |
-
-[Read the contribution portfolio](CONTRIBUTIONS.md) for verified upstream case studies covering the problem, implementation, validation, maintainer feedback, and merge evidence.
-
-Current work includes active contributions to CrewAI, Omarchy, pytest, Ghidra, and other maintained projects. [View the active review queue](https://github.com/pulls?q=is%3Apr+author%3Aketpatil77+is%3Aopen).
 
 ## Execution protocol
 
